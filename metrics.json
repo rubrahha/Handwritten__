@@ -1,0 +1,96 @@
+{
+  "models": {
+    "aci": {
+      "n": 889,
+      "correct": 384,
+      "accuracy": 43.194600674915634,
+      "accuracy_ci": [
+        39.97,
+        46.47
+      ],
+      "cer": 25.41646049810325,
+      "flags": 101,
+      "flag_pct": 11.361079865016873,
+      "flag_ci": [
+        9.44,
+        13.62
+      ],
+      "blank": 0,
+      "loss": 909,
+      "seen": [
+        354,
+        733
+      ],
+      "unseen": [
+        30,
+        156
+      ]
+    },
+    "medical": {
+      "n": 889,
+      "correct": 251,
+      "accuracy": 28.233970753655793,
+      "accuracy_ci": [
+        25.37,
+        31.28
+      ],
+      "cer": 29.770740557479794,
+      "flags": 35,
+      "flag_pct": 3.937007874015748,
+      "flag_ci": [
+        2.84,
+        5.43
+      ],
+      "blank": 0,
+      "loss": 778,
+      "seen": [
+        221,
+        733
+      ],
+      "unseen": [
+        30,
+        156
+      ]
+    },
+    "general": {
+      "n": 889,
+      "correct": 82,
+      "accuracy": 9.22384701912261,
+      "accuracy_ci": [
+        7.49,
+        11.31
+      ],
+      "cer": 59.887844301500905,
+      "flags": 13,
+      "flag_pct": 1.4623172103487063,
+      "flag_ci": [
+        0.86,
+        2.49
+      ],
+      "blank": 0,
+      "loss": 859,
+      "seen": [
+        70,
+        733
+      ],
+      "unseen": [
+        12,
+        156
+      ]
+    }
+  },
+  "selected": "medical",
+  "probe": {
+    "n": 64,
+    "greedy_correct": 15,
+    "any_correct": 21,
+    "mixed_rewards": 21,
+    "recoverable": 6,
+    "risky_recoverable": 0
+  },
+  "lexicon": "training proxy",
+  "device": "Tesla T4",
+  "torch": "2.14.1+cu130",
+  "transformers": "4.57.3",
+  "source": "Reconstructed from the original Colab console output. Predictions regenerated separately."
+}
